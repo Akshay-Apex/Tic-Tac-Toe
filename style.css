@@ -1,0 +1,136 @@
+body {
+  background-color: #00101a;
+  color: #76e1fe;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 5rem;
+  font-size: 3rem;
+}
+
+.board {
+  display: grid;
+  justify-content: center;
+  margin-top: 30px;
+  grid-template-columns: repeat(3, 100px);
+  gap: 0; 
+}
+
+.cells {
+  color: rgb(255, 140, 0);
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  font-size: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 8px solid #00101a;
+  border-bottom: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cells:hover {
+  background-color: rgb(34, 42, 45);
+}
+
+#reset-Button:hover {
+  background-color: rgb(76, 203, 220);
+}
+
+
+.status {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.winner-x {
+  color: rgb(0, 255, 4);
+  font-weight: bold;
+}
+
+.winner-o {
+  color: rgb(255, 38, 0);
+  font-weight: bold;
+}
+
+.draw {
+  color: rgb(255, 157, 0);
+  font-weight: bold;
+}
+
+#reset-Button {
+  background-color: rgb(255, 157, 0);
+  margin: 25px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  border: none;
+}
+
+/* Small screens phones */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+    margin-top: 3rem;
+  }
+
+  .board {
+    grid-template-columns: repeat(3, 80px);
+  }
+
+  .cells {
+    width: 80px;
+    height: 80px;
+    font-size: 3rem;
+    border: 6px solid #00101a;
+    color: rgb(255, 140, 0);
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .status {
+    font-size: 1.4rem;
+  }
+
+  #reset-Button {
+    font-size: 1rem;
+    padding: 8px 16px;
+    margin: 20px;
+  }
+}
+
+/* Medium screens tablets, large phones */
+@media (min-width: 481px) and (max-width: 768px) {
+  .board {
+    grid-template-columns: repeat(3, 90px);
+  }
+
+  .cells {
+    width: 90px;
+    height: 90px;
+    font-size: 4rem;
+    border: 7px solid #00101a;
+    color: rgb(255, 140, 0);
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+}
